@@ -1,3 +1,5 @@
+![BLACKARCH OPS | LUKS Encryption](file_0000000036e081f5b24b49f5402750fa.png)
+
 <h1 align="center">BlackArch LUKS Encryption</h1>
 
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
