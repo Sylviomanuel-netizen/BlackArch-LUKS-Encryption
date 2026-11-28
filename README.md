@@ -39,6 +39,6 @@ Independent Linux storage encryption research and practical educational document
 
 ## BLACKARCH OPS portfolio
 
-[Main profile](https://github.com/Sylviomanuel-netizen) · [BlackArch Installation Guide](https://github.com/Sylviomanuel-netizen/BlackArch-Installation-Guide) · [BlackArch Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android)
+[Main profile](https://github.com/Sylviomanuel-netizen) · [BlackArch-Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android) · [RestlessOS-Moto-G-2025](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025) · [BlackArch-OPS-Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) · [GrapheneOS-Installation-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) · [GrapheneOS-Privacy-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Privacy-Guide.) · [Whonix-Installation-Guide](https://github.com/Sylviomanuel-netizen/Whonix-Installation-Guide) · [BlackArch-Installation-Guide](https://github.com/Sylviomanuel-netizen/BlackArch-Installation-Guide)
 
 Independent educational project, not affiliated with upstream developers.
