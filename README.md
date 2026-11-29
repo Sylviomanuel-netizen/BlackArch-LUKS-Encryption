@@ -22,7 +22,7 @@ Independent Linux storage encryption research and practical educational document
 ## Documentation
 
 | Module | Purpose |
-| --- | --- |
+|:---| --- |
 | [Architecture](docs/architecture.md) | LUKS and dm-crypt fundamentals |
 | [Inspection](docs/inspection.md) | Read-only storage checks |
 | [Disposable lab](docs/lab.md) | LUKS2 on a regular test file |
